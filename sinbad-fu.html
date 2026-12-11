@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sinbad Fu | REG Advisory</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: #eef2f5;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+  }
+  .wrapper { width: 100%; max-width: 400px; }
+  .card {
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.08);
+    overflow: hidden;
+    position: relative;
+  }
+  .curve {
+    position: absolute;
+    top: 0; right: 0;
+    width: 150px;
+    height: 120px;
+    background: linear-gradient(145deg, #00bfa5 0%, #00796b 100%);
+    border-bottom-left-radius: 100px;
+    z-index: 1;
+  }
+  .curve-content {
+    position: absolute;
+    top: 16px; right: 14px;
+    text-align: right;
+    color: white;
+    z-index: 2;
+  }
+  .company-name {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    line-height: 1.2;
+  }
+  .entities {
+    margin-top: 12px;
+    font-size: 11px;
+    color: #546e7a;
+    line-height: 1.4;
+  }
+  .entities strong { color: #00695c; }
+  .logo-circle {
+    width: 40px; height: 40px;
+    background: white;
+    border-radius: 50%;
+    margin: 8px 0 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 20px;
+    color: #00796b;
+  }
+  .main {
+    position: relative;
+    z-index: 3;
+    padding: 22px 20px 16px;
+    padding-right: 140px;
+  }
+  .name {
+    font-size: 24px;
+    font-weight: 700;
+    color: #01579b;
+  }
+  .quals {
+    font-size: 12px;
+    color: #607d8b;
+    margin-top: 5px;
+  }
+  .title {
+    font-size: 14.5px;
+    color: #00695c;
+    font-weight: 600;
+    margin-top: 1px;
+  }
+  .contacts {
+    margin-top: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 13px;
+  }
+  .contact-row {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #37474f;
+  }
+  .contact-row a { color: #37474f; text-decoration: none; }
+  .icon { width: 16px; text-align: center; opacity: 0.65; }
+  .website {
+    margin-top: 10px;
+    font-size: 13px;
+  }
+  .website a {
+    color: #00897b;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .address {
+    margin-top: 10px;
+    font-size: 11.5px;
+    color: #78909c;
+    line-height: 1.35;
+  }
+  .actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    padding: 0 16px 16px;
+  }
+  .btn {
+    display: block;
+    text-align: center;
+    padding: 11px 8px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+  }
+  .btn-call { background: #00acc1; color: white; }
+  .btn-wa { background: #25d366; color: white; }
+  .btn-email { background: #0288d1; color: white; }
+  .btn-save { background: #00796b; color: white; }
+</style>
+</head>
+<body>
+<div class="wrapper">
+  <div class="card">
+    <div class="curve"></div>
+    <div class="curve-content">
+      <div class="company-name">REG GROUP</div>
+      <div class="logo-circle">R</div>
+    </div>
+    <div class="main">
+      <div class="name">Sinbad Fu</div>
+      <div class="name-cn">傅善栢</div>
+      <div class="quals">CPA, CIA</div>
+      <div class="title">Director</div>
+      <div class="contacts">
+        <div class="contact-row"><span class="icon">📞</span> <a href="tel:+85293790360">+852 9379 0360</a></div>
+        <div class="contact-row"><span class="icon">📞</span> <a href="tel:+85236650168">+852 3665 0168</a></div>
+        <div class="contact-row"><span class="icon">✉️</span> <a href="mailto:sf@regadvisory.com">sf@regadvisory.com</a></div>
+      </div>
+      <div class="website"><a href="https://www.regadvisory.com" target="_blank">🌐 www.regadvisory.com</a></div>
+      <div class="address">
+        Flat A, 8/F, Kee Shing Centre<br>
+        74–76 Kimberley Road, Tsim Sha Tsui
+      </div>
+      <div class="entities">
+        <strong>REG Group</strong><br>
+        REG Advisory · REG Compliance · REG CPA
+      </div>
+    </div>
+  </div>
+  <div class="actions">
+    <a href="tel:+85293790360" class="btn btn-call">Call</a>
+    <a href="https://wa.me/85293790360" class="btn btn-wa" target="_blank">WhatsApp</a>
+    <a href="mailto:sf@regadvisory.com" class="btn btn-email">Email</a>
+    <a href="#" class="btn btn-save" onclick="saveContact(); return false;">Save</a>
+  </div>
+</div>
+
+<script>
+function saveContact() {
+  const vcf = `BEGIN:VCARD
+VERSION:3.0
+N:Fu;Sinbad;;;
+FN:Sinbad Fu
+ORG:REG Advisory
+TITLE:Director
+TEL;TYPE=CELL:+85293790360
+TEL;TYPE=WORK:+85236650168
+EMAIL:sf@regadvisory.com
+URL:https://www.regadvisory.com
+END:VCARD`;
+  const dataUrl = 'data:text/vcard;charset=utf-8,' + encodeURIComponent(vcf);
+  const a = document.createElement('a');
+  a.href = dataUrl;
+  a.download = 'Sinbad_Fu_REG.vcf';
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+}
+</script>
+</body>
+</html>
