@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Fu;Sinbad;;;
+FN:Sinbad Fu 傅善栢
+NICKNAME:傅善栢
+ORG:REG Advisory
+TITLE:Director
+TEL;TYPE=CELL,VOICE:+852 9379 0360
+TEL;TYPE=WORK,VOICE:+852 3665 0168
+EMAIL;TYPE=INTERNET,WORK:sf@regadvisory.com
+URL;TYPE=WORK:https://www.regadvisory.com
+ADR;TYPE=WORK:;;Flat A\, 8/F\, Kee Shing Centre\, 74–76 Kimberley Road;Tsim Sha Tsui;;;
+NOTE:CPA\, CIA
+END:VCARD
