@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Wong;Nami;;;
+FN:Nami Wong 黃綺汶
+NICKNAME:黃綺汶
+ORG:REG Advisory
+TITLE:Director
+TEL;TYPE=CELL,VOICE:+852 9440 8168
+TEL;TYPE=WORK,VOICE:+852 3665 0168
+TEL;TYPE=CELL,VOICE:+86 131 8912 8419
+EMAIL;TYPE=INTERNET,WORK:nw@regadvisory.com
+URL;TYPE=WORK:https://www.regadvisory.com
+ADR;TYPE=WORK:;;Flat A\, 8/F\, Kee Shing Centre\, 74–76 Kimberley Road;Tsim Sha Tsui;;;
+NOTE:CPA\, LLB\, CESGA
+END:VCARD

@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Cheng;Kingsley;;;FCPA
+FN:Kingsley Cheng 鄭璟燁
+NICKNAME:鄭璟燁
+ORG:REG Advisory
+TITLE:Director
+TEL;TYPE=CELL,VOICE:+852 6208 0616
+TEL;TYPE=WORK,VOICE:+852 3665 0168
+EMAIL;TYPE=INTERNET,WORK:kc@regadvisory.com
+URL;TYPE=WORK:https://www.regadvisory.com
+ADR;TYPE=WORK:;;Flat A\, 8/F\, Kee Shing Centre\, 74-76 Kimberley Road;Tsim Sha Tsui;;;Hong Kong
+NOTE:FCPA\, ACA\, CESGA\, MSc
+END:VCARD
